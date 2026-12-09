@@ -1,0 +1,27 @@
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  figure,
+  blockquote {
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+  }
+
+  h1 em,
+  h2 em,
+  h3 em {
+    font-style: italic;
+    color: var(--color-brick);
+  }
+}
