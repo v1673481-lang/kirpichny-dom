@@ -1,0 +1,17 @@
+{
+  "name": "kirpichny-dom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Лендинг «Кирпичный Дом» — строительство домов из кирпича и поставка стройматериалов по Крыму.",
+  "scripts": {
+    "css": "tailwindcss -i src/input.css -o assets/site.css --minify",
+    "css:watch": "tailwindcss -i src/input.css -o assets/site.css --watch",
+    "check": "node build.mjs",
+    "serve": "node serve.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
